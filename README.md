@@ -43,8 +43,10 @@ git clone https://github.com/czaj/Tools.git toolboxes/Tools && git -C toolboxes/
 
 Standard errors come from the inverse of the observed Hessian (`RobustStd = 0`). Costs are in 2013 DKK, as shown to respondents.
 
-## Citation
+## How to cite
 
-Please cite the paper when using the data or code.
+Marianne Zandersen, Adam Szczęsny, Mikołaj Czajkowski. *Replication package for Private gardens and the household costs of urban greening*. GitHub, [czaj/gardens-replication](https://github.com/czaj/gardens-replication). Include the release tag or the commit permalink for the version used.
+
+For the empirical results, cite Marianne Zandersen, Adam Szczęsny and Mikołaj Czajkowski (2026), *Private gardens and the household costs of urban greening*, manuscript. For replication, also cite this repository and record the commit used. The mixed logit and latent class implementations are documented in [DCE](https://github.com/czaj/DCE).
 
 Contact: Mikołaj Czajkowski, University of Warsaw, mc@uw.edu.pl.
