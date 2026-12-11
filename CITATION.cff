@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: Cite this replication package alongside the associated manuscript, as described in the README. Report
+  the Git commit used.
+type: software
+title: Replication package for Private gardens and the household costs of urban greening
+authors:
+- family-names: Zandersen
+  given-names: Marianne
+- family-names: Szczęsny
+  given-names: Adam
+- family-names: Czajkowski
+  given-names: Mikołaj
+  orcid: https://orcid.org/0000-0001-5118-2308
+repository-code: https://github.com/czaj/gardens-replication
+url: https://github.com/czaj/gardens-replication
