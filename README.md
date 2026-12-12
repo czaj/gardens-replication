@@ -1,5 +1,7 @@
 # Replication package: Private gardens and the household costs of urban greening
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133478.svg)](https://doi.org/10.5281/zenodo.25133478)
+
 Marianne Zandersen, Adam Szczęsny, Mikołaj Czajkowski (2026). Submitted to *Ecological Economics*.
 
 Files in this repository:
@@ -45,7 +47,7 @@ Standard errors come from the inverse of the observed Hessian (`RobustStd = 0`).
 
 ## How to cite
 
-Marianne Zandersen, Adam Szczęsny, Mikołaj Czajkowski. *Replication package for Private gardens and the household costs of urban greening*. GitHub, [czaj/gardens-replication](https://github.com/czaj/gardens-replication). Include the release tag or the commit permalink for the version used.
+Marianne Zandersen, Adam Szczęsny, Mikołaj Czajkowski. *Replication package for Private gardens and the household costs of urban greening*. Zenodo, [doi:10.5281/zenodo.25133478](https://doi.org/10.5281/zenodo.25133478). Source code: [czaj/gardens-replication](https://github.com/czaj/gardens-replication). This DOI covers all versions and resolves to the latest one; the DOI of each release is listed on its Zenodo page. Cite the release you used, or give the commit permalink if you used code between releases.
 
 For the empirical results, cite Marianne Zandersen, Adam Szczęsny and Mikołaj Czajkowski (2026), *Private gardens and the household costs of urban greening*, manuscript. For replication, also cite this repository and record the commit used. The mixed logit and latent class implementations are documented in [DCE](https://github.com/czaj/DCE).
 
