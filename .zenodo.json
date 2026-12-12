@@ -1,0 +1,36 @@
+{
+  "title": "Replication package for: Private gardens and the household costs of urban greening",
+  "upload_type": "dataset",
+  "description": "<p>Data, MATLAB and Python code, stored estimates and tables, and the online appendix for Zandersen, Szczęsny and Czajkowski, <em>Private gardens and the household costs of urban greening</em> (submitted to Ecological Economics).</p><p>The data come from a discrete choice experiment survey in Denmark (costs in 2013 DKK). The README describes the files, the software needed and the order in which to run the code.</p>",
+  "creators": [
+    {
+      "name": "Zandersen, Marianne",
+      "affiliation": "Aarhus University"
+    },
+    {
+      "name": "Szczęsny, Adam"
+    },
+    {
+      "name": "Czajkowski, Mikołaj",
+      "affiliation": "University of Warsaw",
+      "orcid": "0000-0001-5118-2308"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "discrete choice experiment",
+    "urban greening",
+    "private gardens",
+    "green infrastructure",
+    "mixed logit",
+    "latent class",
+    "replication package"
+  ],
+  "language": "eng",
+  "communities": [
+    {
+      "identifier": "czaj"
+    }
+  ]
+}
